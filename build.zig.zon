@@ -1,0 +1,18 @@
+.{
+    .name = .ws_chat,
+    .version = "0.0.0",
+    .fingerprint = 0xc78f3b187d744fde,
+    .minimum_zig_version = "0.15.2",
+    .dependencies = .{
+        .zap = .{
+            .url = "git+https://github.com/zigzap/zap?ref=v0.11.0#66c5dc42c781bbb8a9100afda3c7e69ee96eddf3",
+            .hash = "zap-0.10.6-GoeB8xCEJABLgoiZjWZMMT5TsoZ5OO2EZe6j24RTUYEH",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "cmd",
+    },
+}
